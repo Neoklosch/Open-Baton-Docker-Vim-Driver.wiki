@@ -1,11 +1,11 @@
 OpenStack and Open Baton with Vagrant
 -------------------------------------
 
-To setup a OpenStack environment based on VirtualBox follow the tutorial bellow:
+To setup an OpenStack environment based on VirtualBox follow the tutorial bellow:
 
 **Pre-Requisites**
 
-Be sure to have Vagrant installed in your system, if using debian-based Linux 
+Be sure to have Vagrant installed on your system if using debian-based Linux 
 distribution just run 
 
 ```bash
@@ -14,8 +14,8 @@ apt-get install vagrant
 
 **Installing Devstack with Vagrant**
 
-Copy the Vagrant file located at the doc/files folder in this repository. Put it 
-in a directory and rename ir to Vagrantfile. Name the directory so it can indicated
+Copy the Vagrant file located at the doc/files folder in this repository. Put it in a
+ directory and rename ir to Vagrantfile. Name the directory so it can indicated
 that there is the place of the Devstack installation.
 
 After that do: 
