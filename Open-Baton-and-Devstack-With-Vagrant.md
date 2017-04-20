@@ -1,6 +1,3 @@
-OpenStack and Open Baton with Vagrant
--------------------------------------
-
 To setup an OpenStack environment based on VirtualBox follow the tutorial bellow:
 
 **Pre-Requisites**
